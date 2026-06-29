@@ -69,7 +69,7 @@ let name = "oluwaseyi";
 const number = 5;
 for (let i=1; i <= 12; i++){
     text +=`${number} x ${i} = ${number * i}<br>`;
-    // console.log(number * i);
+   
 };
 document.getElementById("demo10").innerHTML = text;
 
